@@ -9,4 +9,4 @@ git commit -m "type message"
 
 git push origin master
 
-git fetch origin master
+git pull origin master
